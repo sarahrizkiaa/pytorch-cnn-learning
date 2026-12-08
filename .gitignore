@@ -1,0 +1,15 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+
+# Model weights
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
